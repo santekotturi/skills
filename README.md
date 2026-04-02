@@ -1,5 +1,7 @@
 # Skills
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 Shared [Claude Code](https://docs.anthropic.com/en/docs/claude-code) skills by [@santekotturi](https://github.com/santekotturi).
 
 ## What are skills?
@@ -84,8 +86,21 @@ chmod +x install.sh uninstall.sh
 git clone https://github.com/santekotturi/skills.git
 ```
 
+## Security
+
+The install script only creates symlinks — it does not execute any skill code, download anything, or modify existing files. You can audit exactly what it does:
+
+- [`install.sh`](install.sh) — creates symlinks into `~/.claude/skills/`, never overwrites existing files
+- [`uninstall.sh`](uninstall.sh) — removes only symlinks that point back to this repo
+
+Skills themselves are markdown instruction files (`.md`). They contain no executable code — Claude Code reads them as reference documentation at runtime.
+
 ## Adding your own skills
 
 1. Create a new folder in this repo with a `SKILL.md` file
 2. Run `./install.sh` — it will link the new skill and skip existing ones
 3. Commit and push to share with others
+
+## License
+
+[MIT](LICENSE)
