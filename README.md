@@ -24,7 +24,7 @@ cd skills
 ./install.sh
 ```
 
-That's it. The script creates symlinks from this repo into `~/.claude/skills/` where Claude Code discovers them. Next time you start a Claude Code session, the skills will be available.
+That's it. The script creates symlinks from this repo into `~/.claude/skills/` (Claude Code) and `~/.agents/skills/` (the cross-runtime dir read by Codex, Copilot CLI, and Gemini CLI). Next time you start a session, the skills will be available. It never overwrites anything that already exists.
 
 ### Verify it worked
 
@@ -54,9 +54,28 @@ This only removes the symlinks — your `~/.claude/skills/` directory and any ot
 
 ## Skills
 
-| Skill | Description | Requirements |
-|-------|-------------|-------------|
-| `screenshot-to-figma` | Convert a UI screenshot into a Figma mockup using the Figma Plugin API and Lucide icons | [Figma MCP server](https://github.com/nichochar/figma-mcp) connected |
+| Skill | Description |
+|-------|-------------|
+| `devtools-screenshot` | Screenshot workflows via Chrome DevTools MCP, saved to iCloud organized by git branch |
+| `diagnosing-bugs` | Diagnosis loop for hard bugs and performance regressions |
+| `domain-modeling` | Build and sharpen a project's domain model (CONTEXT.md, ADRs) |
+| `find-skills` | Discover and install agent skills |
+| `grilling` | Grill the user relentlessly about a plan, decision, or idea |
+| `prototype` | Build a throwaway prototype to answer a design question |
+| `remotion-best-practices` | Best practices for Remotion video creation in React |
+| `research` | Investigate a question against high-trust primary sources, capture findings as Markdown |
+| `screenshot-to-figma` | Convert a UI screenshot into a Figma mockup (needs a Figma MCP server connected) |
+| `sentry-cli` | Using the Sentry CLI: issues, events, projects, auth |
+| `setup-matt-pocock-skills` | Configure a repo for the engineering skills (issue tracker, triage labels, domain docs) |
+| `to-tickets` | Break a plan or spec into tracer-bullet tickets with blocking relationships |
+| `unslop` | Cut AI tells from any writing; blends ASD-STE100 technical precision with human voice |
+| `vercel-react-best-practices` | React/Next.js performance guidelines from Vercel Engineering |
+| `wayfinder` | Plan work bigger than one agent session as a shared map of decision tickets |
+| `writing-for-agents` | Writing documents for agents (skills, AGENTS.md, CLAUDE.md) |
+
+### Provenance
+
+Not all of these are mine. `remotion-best-practices` is Remotion's official skill, `vercel-react-best-practices` is Vercel's, `sentry-cli` is Sentry's, and several of the engineering-process skills (`diagnosing-bugs`, `domain-modeling`, `grilling`, `prototype`, `research`, `to-tickets`, `wayfinder`, `writing-for-agents`, `find-skills`, `setup-matt-pocock-skills`) come from Matt Pocock's skills collection. They're vendored here (some with local edits) so one clone sets up a whole machine; upstream credit belongs to their authors.
 
 ### screenshot-to-figma
 
