@@ -75,7 +75,7 @@ This only removes the symlinks — your `~/.claude/skills/` directory and any ot
 
 ### Provenance
 
-Not all of these are mine. `remotion-best-practices` is Remotion's official skill, `vercel-react-best-practices` is Vercel's, `sentry-cli` is Sentry's, and several of the engineering-process skills (`diagnosing-bugs`, `domain-modeling`, `grilling`, `prototype`, `research`, `to-tickets`, `wayfinder`, `writing-for-agents`, `find-skills`, `setup-matt-pocock-skills`) come from Matt Pocock's skills collection. They're vendored here (some with local edits) so one clone sets up a whole machine; upstream credit belongs to their authors.
+Not all of these are mine. `remotion-best-practices` is Remotion's official skill, `vercel-react-best-practices` is Vercel's, `sentry-cli` is Sentry's, and several of the engineering-process skills (`diagnosing-bugs`, `domain-modeling`, `grilling`, `prototype`, `research`, `to-tickets`, `wayfinder`, `writing-for-agents`, `find-skills`, `setup-matt-pocock-skills`) come from Matt Pocock's skills collection. `babysit-pr`, `council`, `file-pr`, `full-send`, `full-stop`, `leaving-pr-comments`, `modernize`, `sol-loop` and `takeover` come from Theo Browne's [tstack](https://github.com/t3dotgg/tstack) (MIT). They're vendored here (some with local edits) so one clone sets up a whole machine; upstream credit belongs to their authors.
 
 ### screenshot-to-figma
 
@@ -112,7 +112,7 @@ The install script only creates symlinks — it does not execute any skill code,
 - [`install.sh`](install.sh) — creates symlinks into `~/.claude/skills/`, never overwrites existing files
 - [`uninstall.sh`](uninstall.sh) — removes only symlinks that point back to this repo
 
-Skills themselves are markdown instruction files (`.md`). They contain no executable code — Claude Code reads them as reference documentation at runtime.
+Skills themselves are markdown instruction files (`.md`). Most contain no executable code — Claude Code reads them as reference documentation at runtime. The exception is `babysit-pr/scripts/pr-wait`, a Python script that polls a PR through the `gh` CLI and keeps state in `~/.local/state/pr-wait/`.
 
 ## Adding your own skills
 
