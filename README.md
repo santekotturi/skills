@@ -68,7 +68,6 @@ This only removes the symlinks — your `~/.claude/skills/` directory and any ot
 | `sentry-cli` | Using the Sentry CLI: issues, events, projects, auth |
 | `setup-matt-pocock-skills` | Configure a repo for the engineering skills (issue tracker, triage labels, domain docs) |
 | `to-tickets` | Break a plan or spec into tracer-bullet tickets with blocking relationships |
-| `unslop` | Cut AI tells from any writing; blends ASD-STE100 technical precision with human voice |
 | `vercel-react-best-practices` | React/Next.js performance guidelines from Vercel Engineering |
 | `wayfinder` | Plan work bigger than one agent session as a shared map of decision tickets |
 | `writing-for-agents` | Writing documents for agents (skills, AGENTS.md, CLAUDE.md) |
